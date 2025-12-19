@@ -8,9 +8,6 @@ The system provides a full workflow, from VAT baking to crowd painting and
 final mesh combination, allowing the creation of heterogeneous animated masses
 using a small set of base characters, textures, and animations.
 
-https://github.com/user-attachments/assets/0ef0484e-6da7-4602-aecf-f65a9ee71572
-
-
 ---
 
 ## Overview
@@ -140,9 +137,9 @@ into optimized VAT-driven meshes.
 
 ---
 
-## Screenshots / Video
+## Video
 
-(Add a short video showing the full workflow: baking → painting → combining.)
+https://github.com/user-attachments/assets/0ef0484e-6da7-4602-aecf-f65a9ee71572
 
 ---
 
